@@ -1,9 +1,9 @@
 ## Getting Started
 * [What is OpenGL](https://github.com/hls333555/OpenGL/wiki/What-is-OpenGL)
 * [Setting up OpenGL and Creating a Window](https://github.com/hls333555/OpenGL/wiki/Setting-up-OpenGL-and-Creating-a-Window)
+* [Using modern OpenGL](https://github.com/hls333555/OpenGL/wiki/Using-modern-OpenGL)
 
 ## Basic
-* [Using modern OpenGL](https://github.com/hls333555/OpenGL/wiki/Using-modern-OpenGL)
 * [Vertex Buffers and Drawing a Triangle in OpenGL](https://github.com/hls333555/OpenGL/wiki/Vertex-Buffers-and-Drawing-a-Triangle-in-OpenGL)
 * [Vertex Attributes and Layouts in OpenGL](https://github.com/hls333555/OpenGL/wiki/Vertex-Attributes-and-Layouts-in-OpenGL)
 * [How Shaders Work in OpenGL](https://github.com/hls333555/OpenGL/wiki/How-Shaders-Work-in-OpenGL)
