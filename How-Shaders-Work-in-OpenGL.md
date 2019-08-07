@@ -5,3 +5,5 @@ For simplicity, when a draw call is issued, the vertex shader will get called **
 **The primary purpose of the vertex shader is to tell OpenGL where the vertex to be in the screen space.** It has nothing to do with color or lighting etc.
 
 **The primary purpose of the fragment shader is to determine which color the pixel is supposed to be.**
+
+Check [this](https://www.khronos.org/opengl/wiki/Shader_Compilation) for further information on how shader works.
